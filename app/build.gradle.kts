@@ -70,7 +70,9 @@ fun configuredFile(path: String): File {
 
 android {
     namespace = "com.nedrichards.plexwear"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 2 }
+    }
     defaultConfig {
         applicationId = "com.nedrichards.plexwear"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
